@@ -128,7 +128,7 @@ A single bracket prediction ignores uncertainty. 10,000 simulations give us a fu
 
 ## 📊 Results Preview
 
-![Main Chart](charts/chart_main.png)
+![Main Chart](chart_main.png)
 
 ---
 
